@@ -56,7 +56,7 @@
 		"markdown-it-attrs": "^4.5.0",
 		"markdown-it-bracketed-spans": "^1.0.3",
 		"markdown-it-container": "^4.0.0",
-		"markdown-it-footnote": "^4.0.0",
+		"markdown-it-footnote": "^4.1.0",
 		"moment": "^2.31.0",
 		"postcss": "^8.5.35",
 		"sass": "^1.109.0",
@@ -69,7 +69,7 @@
 	},
 	"peerDependencies": {
 		"luxon": "^3.7.2",
-		"markdown-it": "^14.3.3"
+		"markdown-it": "^14.3.4"
 	},
 	"11ty": {
 		"compatibility": ">=3 <4"
