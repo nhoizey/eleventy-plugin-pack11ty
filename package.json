@@ -63,13 +63,13 @@
 		"truncate-html": "^1.2.2"
 	},
 	"devDependencies": {
-		"@11ty/eleventy": "^3.1.8",
+		"@11ty/eleventy": "^3.2.0",
 		"@biomejs/biome": "^1.9.4",
 		"np": "^10.3.0"
 	},
 	"peerDependencies": {
 		"luxon": "^3.7.2",
-		"markdown-it": "^14.3.4"
+		"markdown-it": "^14.4.0"
 	},
 	"11ty": {
 		"compatibility": ">=3 <4"
