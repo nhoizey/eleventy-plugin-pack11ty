@@ -51,12 +51,12 @@
 		"fast-glob": "^3.3.3",
 		"html-minifier-terser": "^7.2.0",
 		"lite-youtube-embed": "^0.3.5",
-		"markdown-it-abbr": "^2.0.0",
+		"markdown-it-abbr": "^2.0.2",
 		"markdown-it-anchor": "^9.2.1",
 		"markdown-it-attrs": "^4.5.0",
 		"markdown-it-bracketed-spans": "^1.0.3",
 		"markdown-it-container": "^4.0.0",
-		"markdown-it-footnote": "^4.1.0",
+		"markdown-it-footnote": "^4.2.0",
 		"moment": "^2.31.0",
 		"postcss": "^8.5.35",
 		"sass": "^1.109.0",
@@ -69,7 +69,7 @@
 	},
 	"peerDependencies": {
 		"luxon": "^3.7.2",
-		"markdown-it": "^14.4.0"
+		"markdown-it": "^14.5.0"
 	},
 	"11ty": {
 		"compatibility": ">=3 <4"
